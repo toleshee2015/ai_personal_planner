@@ -1,0 +1,13 @@
+task_name,priority,estimated_hours,days_until_due,urgency
+Complete assignment,High,2,1,5
+Read research paper,Medium,1,3,3
+Prepare lecture,High,3,1,4
+Attend meeting,Medium,1,2,3
+Exercise,Low,1,5,1
+Develop AI project,High,4,2,5
+Submit report,High,2,1,5
+Study machine learning,Medium,2,4,3
+Write research proposal,High,3,3,4
+Review student work,Medium,2,2,3
+Prepare presentation,Medium,2,4,2
+Learn Python,Low,1,6,1

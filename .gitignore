@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3

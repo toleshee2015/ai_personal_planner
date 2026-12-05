@@ -1,0 +1,4 @@
+Task,Priority,Start,End,Duration,Status
+Complete assignment,High,08:00,10:00,2.0,Scheduled
+Submit report,High,10:00,12:00,2.0,Scheduled
+Develop AI project,High,12:00,16:00,4.0,Scheduled
